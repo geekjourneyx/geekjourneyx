@@ -10,6 +10,13 @@
 
 <img src="./assets/profile/proof.svg" width="100%" alt="十年以上软件工程经验，长期维护 md2wechat，持续开源 Agent Skills" />
 
+## 开源工程实践
+
+**[Agora](https://github.com/geekjourneyx/agora)** · 多 Agent 结构化辩证与审议 <a href="https://github.com/geekjourneyx/agora"><img src="https://img.shields.io/github/stars/geekjourneyx/agora?style=flat-square&amp;label=Stars&amp;color=C6A15B&amp;labelColor=070707" alt="agora GitHub Stars" /></a>  
+**[agent-fs](https://github.com/geekjourneyx/agent-fs)** · 面向 Agent 的跨平台文件操作 CLI <a href="https://github.com/geekjourneyx/agent-fs"><img src="https://img.shields.io/github/stars/geekjourneyx/agent-fs?style=flat-square&amp;label=Stars&amp;color=C6A15B&amp;labelColor=070707" alt="agent-fs GitHub Stars" /></a>  
+**[Awesome Codex Guide](https://github.com/geekjourneyx/awesome-codex-guide)** · Codex 中文工程实践指南  
+**[jina-cli](https://github.com/geekjourneyx/jina-cli)** · Agent 网页读取工具
+
 ## 旗舰作品 · md2wechat
 
 <a href="https://github.com/geekjourneyx/md2wechat-skill"><img src="./assets/profile/project-md2wechat.svg" width="65%" alt="md2wechat — 微信公众号创作与发布基础设施" /></a>
@@ -20,7 +27,7 @@
 
 [Obsidian 插件](https://github.com/geekjourneyx/obsidian-md2wechat) · [DeepSeek Harness 插件](https://github.com/geekjourneyx/dsh-md2wechat)
 
-## 开源实验室
+## 创作与视觉 Skills
 
 <table>
 <tr>
@@ -28,11 +35,6 @@
 <td width="50%" valign="top"><a href="https://github.com/geekjourneyx/hyperframes-motion-director"><img src="./assets/profile/project-hyperframes.svg" width="100%" alt="HyperFrames Motion Director — 产品宣传片与动效视频" /></a><br /><a href="https://github.com/geekjourneyx/hyperframes-motion-director"><img src="https://img.shields.io/github/stars/geekjourneyx/hyperframes-motion-director?style=flat-square&amp;label=Stars&amp;color=C6A15B&amp;labelColor=070707" alt="hyperframes-motion-director GitHub Stars" /></a></td>
 </tr>
 </table>
-
-**[Agora](https://github.com/geekjourneyx/agora)** · 多 Agent 结构化辩证与审议 <a href="https://github.com/geekjourneyx/agora"><img src="https://img.shields.io/github/stars/geekjourneyx/agora?style=flat-square&amp;label=Stars&amp;color=C6A15B&amp;labelColor=070707" alt="agora GitHub Stars" /></a>  
-**[agent-fs](https://github.com/geekjourneyx/agent-fs)** · 面向 Agent 的跨平台文件操作 CLI <a href="https://github.com/geekjourneyx/agent-fs"><img src="https://img.shields.io/github/stars/geekjourneyx/agent-fs?style=flat-square&amp;label=Stars&amp;color=C6A15B&amp;labelColor=070707" alt="agent-fs GitHub Stars" /></a>  
-**[Awesome Codex Guide](https://github.com/geekjourneyx/awesome-codex-guide)** · Codex 中文工程实践指南  
-**[jina-cli](https://github.com/geekjourneyx/jina-cli)** · Agent 网页读取工具
 
 ## 联系与合作
 
