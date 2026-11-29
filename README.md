@@ -20,7 +20,7 @@
 
 [Obsidian 插件](https://github.com/geekjourneyx/obsidian-md2wechat) · [DeepSeek Harness 插件](https://github.com/geekjourneyx/dsh-md2wechat)
 
-## 开源实验室
+## 从系统到产品 · 开源实验室
 
 <table>
 <tr>
