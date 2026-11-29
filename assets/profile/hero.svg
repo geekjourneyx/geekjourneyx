@@ -1,73 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="极客杰尼，AI Builder · Open Source Creator">
-  <title>极客杰尼 · AI Builder · Open Source Creator</title>
-  <desc>把真实需求做成可复用的 AI 产品。分享开源实践与 Agent 技术。</desc>
-  <style>
-    .serif { font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, "Noto Sans CJK SC", serif; }
-    .sans { font-family: Inter, Arial, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
-    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
-    @media (prefers-reduced-motion: reduce) {
-      .motion { display: none; }
-      .pulse { opacity: .45; }
-    }
-  </style>
-
-  <rect width="1280" height="420" rx="18" fill="#070707"/>
-  <rect x="1" y="1" width="1278" height="418" rx="17" fill="none" stroke="#2A2318"/>
-
-  <g transform="translate(58 48)">
-    <rect width="66" height="34" rx="17" fill="#0D0D0D" stroke="#C6A15B"/>
-    <text x="33" y="23" text-anchor="middle" class="mono" font-size="13" letter-spacing="2" fill="#E2C27A">GJ</text>
-    <line x1="84" y1="17" x2="196" y2="17" stroke="#2A2318"/>
-    <text x="212" y="22" class="mono" font-size="12" letter-spacing="1.8" fill="#9B9181">BUILDING SYSTEMS THAT COMPOUND</text>
-  </g>
-
-  <g transform="translate(58 156)">
-    <text class="serif" font-size="72" font-weight="700" letter-spacing="5" fill="#EFE7DA">极客杰尼</text>
-    <text y="48" class="sans" font-size="17" letter-spacing="1.5" fill="#C6A15B">AI Builder · Open Source Creator</text>
-    <text y="102" class="serif" font-size="29" fill="#EFE7DA">把真实需求做成 AI 产品，</text>
-    <text y="140" class="serif" font-size="29" fill="#EFE7DA">把解决方案开源给更多人。</text>
-  </g>
-
-  <g transform="translate(58 350)">
-    <line x1="0" y1="0" x2="18" y2="0" stroke="#E2C27A" stroke-width="2"/>
-    <circle cx="25" cy="0" r="3" fill="#E2C27A"/>
-    <text x="42" y="5" class="sans" font-size="16" fill="#9B9181">分享开源产品、Agent Skills 与 AI 编程实战。</text>
-  </g>
-
-  <g transform="translate(788 80)">
-    <text class="mono" font-size="11" letter-spacing="2" fill="#9B9181">IDEA / PRODUCT / COMMUNITY</text>
-
-    <g transform="translate(0 64)">
-      <line x1="0" y1="0" x2="424" y2="0" stroke="#2A2318"/>
-      <circle cx="0" cy="0" r="5" fill="#C6A15B"/>
-      <circle cx="424" cy="0" r="3" fill="#2A2318"/>
-      <text x="18" y="-13" class="sans" font-size="17" fill="#EFE7DA">内容创作基础设施</text>
-      <text x="18" y="19" class="mono" font-size="10" letter-spacing="1.4" fill="#9B9181">WRITE · DESIGN · PUBLISH</text>
-    </g>
-
-    <g transform="translate(0 142)">
-      <line x1="0" y1="0" x2="424" y2="0" stroke="#2A2318"/>
-      <circle cx="0" cy="0" r="5" fill="#C6A15B"/>
-      <circle cx="212" cy="0" r="4" fill="#E2C27A"/>
-      <circle cx="424" cy="0" r="3" fill="#2A2318"/>
-      <text x="18" y="-13" class="sans" font-size="17" fill="#EFE7DA">Agent Skills</text>
-      <text x="18" y="19" class="mono" font-size="10" letter-spacing="1.4" fill="#9B9181">COMPOSE · AUTOMATE · SHIP</text>
-    </g>
-
-    <g transform="translate(0 220)">
-      <line x1="0" y1="0" x2="424" y2="0" stroke="#2A2318"/>
-      <circle cx="0" cy="0" r="5" fill="#C6A15B"/>
-      <circle cx="424" cy="0" r="3" fill="#2A2318"/>
-      <text x="18" y="-13" class="sans" font-size="17" fill="#EFE7DA">开源与反馈</text>
-      <text x="18" y="19" class="mono" font-size="10" letter-spacing="1.4" fill="#9B9181">BUILD · SHARE · ITERATE</text>
-    </g>
-
-    <circle cx="424" cy="142" r="19" fill="none" stroke="#C6A15B" opacity=".35" class="pulse">
-      <animate class="motion" attributeName="opacity" values=".18;.55;.18" dur="8s" repeatCount="indefinite"/>
-    </circle>
-
-    <circle r="3" fill="#E2C27A">
-      <animateMotion class="motion" dur="9s" repeatCount="indefinite" path="M0 64 H424 V142 H0 V220 H424"/>
-    </circle>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450" role="img" aria-labelledby="t d">
+<title id="t">Geek Journey — Works in Progress</title><desc id="d">Independent AI Builder and Agent Systems Engineer. Good tools, made with care.</desc>
+<style>.s{font-family:Arial,Helvetica,sans-serif}.m{font-family:ui-monospace,Consolas,monospace}.ink{fill:#20201e}.red{fill:#c53d2a}.orbit{transform-origin:779px 222px;animation:rotate 38s linear infinite}@keyframes rotate{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.orbit{animation:none}}</style>
+<rect width="1000" height="450" fill="#f4f0e7"/><path d="M32 52H968M32 399H968" stroke="#20201e" stroke-width="1"/>
+<g class="m ink" font-size="13"><text x="34" y="35" letter-spacing="2">GJ / SELECTED WORKS</text><text x="966" y="35" text-anchor="end">INDEPENDENT PRACTICE — OPEN SOURCE</text></g>
+<text x="29" y="152" class="s ink" font-size="93" font-weight="bold" letter-spacing="-6">Geek</text>
+<text x="29" y="244" class="s ink" font-size="93" font-weight="bold" letter-spacing="-6">Journey<tspan class="red">.</tspan></text>
+<text x="34" y="293" class="s ink" font-size="21" font-weight="bold">AI Builder / Agent Systems Engineer</text>
+<text x="34" y="334" class="s ink" font-size="25">Good tools, made with care.</text>
+<g fill="none" stroke="#20201e" stroke-width="1"><circle cx="779" cy="222" r="137"/><circle cx="779" cy="222" r="105"/><path d="M642 222H916M779 85V359"/></g>
+<circle cx="779" cy="222" r="73" fill="#c53d2a"/>
+<g class="orbit"><circle cx="779" cy="85" r="10" fill="#c53d2a"/><circle cx="779" cy="359" r="4" fill="#20201e"/></g>
+<path d="M744 228L768 252 819 190" stroke="#f4f0e7" stroke-width="8" fill="none" stroke-linecap="square"/>
+<g class="m ink" font-size="12"><text x="650" y="77">FIG. 01 / THE CRAFT OF BUILDING</text><text x="916" y="381" text-anchor="end">IDEA → TOOL → PEOPLE</text><text x="34" y="428">ENGINEERING · DESIGN · COMMUNITY</text><text x="966" y="428" text-anchor="end">BEIJING / OPEN TO COLLABORATION</text></g>
 </svg>
