@@ -1,73 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="极客杰尼，AI Builder 与 Harness Engineer">
-  <title>极客杰尼 · AI Builder · Harness Engineer</title>
-  <desc>把内容创作、发布与增长，做成可复用的 AI 系统。持续分享 Agent Harness、AI 内容系统与开源产品实战。</desc>
-  <style>
-    .serif { font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, "Noto Sans CJK SC", serif; }
-    .sans { font-family: Inter, Arial, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
-    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
-    @media (prefers-reduced-motion: reduce) {
-      .motion { display: none; }
-      .pulse { opacity: .45; }
-    }
-  </style>
-
-  <rect width="1280" height="420" rx="18" fill="#070707"/>
-  <rect x="1" y="1" width="1278" height="418" rx="17" fill="none" stroke="#2A2318"/>
-
-  <g transform="translate(58 48)">
-    <rect width="66" height="34" rx="17" fill="#0D0D0D" stroke="#C6A15B"/>
-    <text x="33" y="23" text-anchor="middle" class="mono" font-size="13" letter-spacing="2" fill="#E2C27A">GJ</text>
-    <line x1="84" y1="17" x2="196" y2="17" stroke="#2A2318"/>
-    <text x="212" y="22" class="mono" font-size="12" letter-spacing="1.8" fill="#9B9181">BUILDING SYSTEMS THAT COMPOUND</text>
-  </g>
-
-  <g transform="translate(58 156)">
-    <text class="serif" font-size="72" font-weight="700" letter-spacing="5" fill="#EFE7DA">极客杰尼</text>
-    <text y="48" class="sans" font-size="17" letter-spacing="1.5" fill="#C6A15B">AI Builder · Harness Engineer</text>
-    <text y="102" class="serif" font-size="29" fill="#EFE7DA">把内容创作、发布与增长，</text>
-    <text y="140" class="serif" font-size="29" fill="#EFE7DA">做成可复用的 AI 系统。</text>
-  </g>
-
-  <g transform="translate(58 350)">
-    <line x1="0" y1="0" x2="18" y2="0" stroke="#E2C27A" stroke-width="2"/>
-    <circle cx="25" cy="0" r="3" fill="#E2C27A"/>
-    <text x="42" y="5" class="sans" font-size="16" fill="#9B9181">持续分享 Agent Harness、AI 内容系统与开源产品实战。</text>
-  </g>
-
-  <g transform="translate(788 80)">
-    <text class="mono" font-size="11" letter-spacing="2" fill="#9B9181">THREE SYSTEMS / ONE PRACTICE</text>
-
-    <g transform="translate(0 64)">
-      <line x1="0" y1="0" x2="424" y2="0" stroke="#2A2318"/>
-      <circle cx="0" cy="0" r="5" fill="#C6A15B"/>
-      <circle cx="424" cy="0" r="3" fill="#2A2318"/>
-      <text x="18" y="-13" class="sans" font-size="17" fill="#EFE7DA">内容系统</text>
-      <text x="18" y="19" class="mono" font-size="10" letter-spacing="1.4" fill="#9B9181">CREATE · PUBLISH · GROW</text>
-    </g>
-
-    <g transform="translate(0 142)">
-      <line x1="0" y1="0" x2="424" y2="0" stroke="#2A2318"/>
-      <circle cx="0" cy="0" r="5" fill="#C6A15B"/>
-      <circle cx="212" cy="0" r="4" fill="#E2C27A"/>
-      <circle cx="424" cy="0" r="3" fill="#2A2318"/>
-      <text x="18" y="-13" class="sans" font-size="17" fill="#EFE7DA">Agent Harness</text>
-      <text x="18" y="19" class="mono" font-size="10" letter-spacing="1.4" fill="#9B9181">ROUTE · ACT · VERIFY</text>
-    </g>
-
-    <g transform="translate(0 220)">
-      <line x1="0" y1="0" x2="424" y2="0" stroke="#2A2318"/>
-      <circle cx="0" cy="0" r="5" fill="#C6A15B"/>
-      <circle cx="424" cy="0" r="3" fill="#2A2318"/>
-      <text x="18" y="-13" class="sans" font-size="17" fill="#EFE7DA">视觉创作</text>
-      <text x="18" y="19" class="mono" font-size="10" letter-spacing="1.4" fill="#9B9181">DIRECT · COMPOSE · RENDER</text>
-    </g>
-
-    <circle cx="424" cy="142" r="19" fill="none" stroke="#C6A15B" opacity=".35" class="pulse">
-      <animate class="motion" attributeName="opacity" values=".18;.55;.18" dur="8s" repeatCount="indefinite"/>
-    </circle>
-
-    <circle r="3" fill="#E2C27A">
-      <animateMotion class="motion" dur="9s" repeatCount="indefinite" path="M0 64 H424 V142 H0 V220 H424"/>
-    </circle>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img" aria-labelledby="title desc">
+<title id="title">Geek Journey — Code Zen Studio</title><desc id="desc">AI Builder and Agent Systems Engineer. Building tools worth keeping. A retro computing studio.</desc>
+<defs><pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="1" height="1" fill="#bcbcaf"/></pattern><pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1H4" stroke="#333b34" opacity=".35"/></pattern></defs>
+<style>.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.serif{font-family:Georgia,'Times New Roman',serif}.sans{font-family:Arial,sans-serif}.cursor{animation:blink 1.6s steps(1,end) infinite}.signal{animation:signal 5s ease-in-out infinite}@keyframes blink{50%{opacity:0}}@keyframes signal{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){.cursor,.signal{animation:none}}</style>
+<rect x="1" y="1" width="998" height="458" rx="8" fill="#eeeee4" stroke="#282e28" stroke-width="2"/>
+<rect x="2" y="2" width="996" height="34" rx="6" fill="#f9f8ef"/><path d="M2 36H998" stroke="#282e28" stroke-width="2"/>
+<g fill="#252c27" class="mono" font-size="14"><text x="23" y="24" font-weight="bold">GJ.</text><text x="80" y="24">CODE ZEN STUDIO</text><text x="975" y="24" text-anchor="end">INDEPENDENT BUILDER / 10+ YEARS IN ENGINEERING</text></g>
+<rect x="14" y="49" width="972" height="372" fill="url(#dots)"/>
+<rect x="42" y="77" width="608" height="324" fill="#252c27" opacity=".20"/><rect x="35" y="70" width="608" height="324" fill="#fcfbf2" stroke="#282e28" stroke-width="2"/>
+<rect x="36" y="71" width="606" height="31" fill="#e6e6db"/><path d="M36 103H642" stroke="#282e28" stroke-width="2"/>
+<rect x="47" y="79" width="14" height="14" fill="#fcfbf2" stroke="#282e28"/><path d="M75 80H219M75 84H219M75 88H219M75 92H219M461 80H630M461 84H630M461 88H630M461 92H630" stroke="#969b8d"/>
+<text x="340" y="91" text-anchor="middle" class="mono" fill="#252c27" font-size="12">about / geekjourney</text>
+<text x="64" y="144" class="mono" font-size="13" letter-spacing="1.4" fill="#4e6354">A QUIET PLACE TO BUILD</text>
+<text x="61" y="213" class="serif" font-size="65" fill="#242b25" letter-spacing="-2">Geek Journey.</text>
+<text x="64" y="250" class="sans" font-size="21" font-weight="bold" fill="#344b3a">AI Builder · Agent Systems Engineer</text>
+<text x="64" y="292" class="sans" font-size="24" fill="#282e28">Building tools worth keeping.</text>
+<path d="M64 322H612" stroke="#b6b8aa"/><text x="64" y="354" class="mono" fill="#4e6354" font-size="15">$ build --with-care</text><rect x="245" y="340" width="9" height="17" fill="#4e6354" class="cursor"/>
+<rect x="680" y="82" width="271" height="226" rx="17" fill="#c7c9b9" stroke="#282e28" stroke-width="2"/><rect x="690" y="92" width="251" height="180" rx="12" fill="#262f28" stroke="#78816e" stroke-width="2"/><rect x="701" y="103" width="229" height="158" rx="6" fill="url(#lines)"/>
+<g class="mono" fill="#c4dda6"><text x="715" y="128" font-size="11" letter-spacing="1">GJ / WORKBENCH</text><path d="M715 139H916" stroke="#6d8063"/><text x="715" y="164" font-size="14">01  Agent systems</text><text x="715" y="187" font-size="14">02  Open source</text><text x="715" y="210" font-size="14">03  Product craft</text><circle cx="719" cy="237" r="4" fill="#c4dda6" class="signal"/><text x="733" y="241" font-size="12">ready to connect</text></g>
+<path d="M703 289H747M755 289H771" stroke="#737e6d" stroke-width="3"/><circle cx="923" cy="289" r="5" fill="#557c4c"/><path d="M798 309V320H833V309M774 320H856V326H774Z" fill="#c7c9b9" stroke="#282e28"/>
+<g transform="translate(682 348)"><path d="M0 0H22L31 9H54V39H0Z" fill="#c4cdb4" stroke="#344b3a" stroke-width="2"/><path d="M10 17H42M10 25H32" stroke="#344b3a" stroke-width="2"/><text x="67" y="12" class="mono" font-size="10" letter-spacing="1.3" fill="#4e6354">FLAGSHIP PROJECT</text><text x="67" y="37" class="sans" font-size="25" font-weight="bold" fill="#282e28">md2wechat</text></g>
+<path d="M2 426H998" stroke="#282e28" stroke-width="2"/><text x="25" y="447" class="mono" font-size="12" fill="#4e6354">GEEK JOURNEY / CODE ZEN STUDIO</text><text x="975" y="447" text-anchor="end" class="mono" font-size="12" fill="#4e6354">BUILD · SHARE · CONNECT</text>
 </svg>
